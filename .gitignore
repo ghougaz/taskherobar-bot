@@ -1,0 +1,23 @@
+# Calibração e estado — específicos de cada máquina
+positions.json
+cooldowns.json
+
+# Templates capturados da tela do usuário
+chest_notification_template.png
+blue_chest_template.png
+
+# Arquivos de debug
+debug_region.png
+debug_blue_chest.png
+
+# Templates antigos / não utilizados
+chest_ready_template.png
+chest_template.png
+TaskBarHero.zip
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
